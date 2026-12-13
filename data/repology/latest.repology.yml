@@ -1,68 +1,78 @@
-- repo: pardus_21
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: bmon
+  binnames:
+    - bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: 1:4.0-10
+  status: outdated
+  maintainers:
+    - pmatthaei@debian.org
+  categories:
+    - universe/net
+- repo: nix_stable_24_11
+  srcname: bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: null
+  status: outdated
+  summary: Network bandwidth monitor
+  maintainers:
+    - bjorn.forsman@gmail.com
+    - mail@pascal-wittmann.de
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_25_05
+  srcname: bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: null
+  status: outdated
+  summary: Network bandwidth monitor
+  maintainers:
+    - bjorn.forsman@gmail.com
+    - mail@pascal-wittmann.de
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_25_11
+  srcname: bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: null
+  status: outdated
+  summary: Network bandwidth monitor
+  maintainers:
+    - bjorn.forsman@gmail.com
+    - mail@pascal-wittmann.de
+  licenses:
+    - BSD-2-Clause
+- repo: raspbian_stable
   subrepo: main
   srcname: bmon
   binnames:
     - bmon
   visiblename: bmon
   version: "4.0"
-  origversion: 1:4.0-7
-  status: outdated
-  maintainers:
-    - pmatthaei@debian.org
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: bmon
-  binnames:
-    - bmon
-  visiblename: bmon
-  version: "4.0"
   origversion: 1:4.0-10
   status: outdated
   maintainers:
     - pmatthaei@debian.org
   categories:
     - net
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: raspbian_testing
+  subrepo: main
   srcname: bmon
   binnames:
     - bmon
   visiblename: bmon
-  version: "4.0"
-  origversion: 1:4.0-10
-  status: outdated
+  version: "5.0"
+  origversion: 1:5.0-1
+  status: newest
   maintainers:
     - pmatthaei@debian.org
   categories:
     - net
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bmon
-  binname: bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: 4.0-r1
-  status: outdated
-  summary: bandwidth monitor and rate estimator
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - BSD MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: bmon
-  binname: bmon-doc
-  visiblename: bmon-doc
-  version: "4.0"
-  origversion: 4.0-r1
-  status: outdated
-  summary: bandwidth monitor and rate estimator (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - BSD MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: bmon
@@ -193,19 +203,6 @@
     - fcolista@alpinelinux.org
   licenses:
     - BSD MIT
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: bmon
-  binnames:
-    - bmon
-  visiblename: bmon
-  version: "3.8"
-  origversion: 1:3.8-2build1
-  status: outdated
-  maintainers:
-    - onlyjob@debian.org
-  categories:
-    - universe/net
 - repo: alpine_3_23
   subrepo: community
   srcname: bmon
@@ -258,14 +255,40 @@
     - fcolista@alpinelinux.org
   licenses:
     - BSD MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bmon
+  binname: bmon
+  visiblename: bmon
+  version: "5.0"
+  origversion: 5.0-r0
+  status: newest
+  summary: bandwidth monitor and rate estimator
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - BSD MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bmon
+  binname: bmon-doc
+  visiblename: bmon-doc
+  version: "5.0"
+  origversion: 5.0-r0
+  status: newest
+  summary: bandwidth monitor and rate estimator (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - BSD MIT
 - repo: alpine_edge
   subrepo: community
   srcname: bmon
   binname: bmon
   visiblename: bmon
-  version: "4.0"
-  origversion: 4.0-r2
-  status: outdated
+  version: "5.0"
+  origversion: 5.0-r0
+  status: newest
   summary: bandwidth monitor and rate estimator
   maintainers:
     - fcolista@alpinelinux.org
@@ -276,9 +299,9 @@
   srcname: bmon
   binname: bmon-doc
   visiblename: bmon-doc
-  version: "4.0"
-  origversion: 4.0-r2
-  status: outdated
+  version: "5.0"
+  origversion: 5.0-r0
+  status: newest
   summary: bandwidth monitor and rate estimator (documentation)
   maintainers:
     - fcolista@alpinelinux.org
@@ -511,22 +534,6 @@
   visiblename: bmon
   version: "4.0"
   origversion: 4.0-11.el10_0
-  status: outdated
-  summary: Bandwidth monitor and rate estimator
-  licenses:
-    - BSD-2-Clause and MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: bmon
-  binnames:
-    - bmon
-    - bmon-debuginfo
-    - bmon-debugsource
-  visiblename: bmon
-  version: "4.0"
-  origversion: 4.0-8.fc39
   status: outdated
   summary: Bandwidth monitor and rate estimator
   licenses:
@@ -828,43 +835,19 @@
     - mail@pascal-wittmann.de
   licenses:
     - BSD-2-Clause
-- repo: nix_stable_24_11
-  srcname: bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: null
-  status: outdated
-  summary: Network bandwidth monitor
-  maintainers:
-    - bjorn.forsman@gmail.com
-    - mail@pascal-wittmann.de
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_25_05
-  srcname: bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: null
-  status: outdated
-  summary: Network bandwidth monitor
-  maintainers:
-    - bjorn.forsman@gmail.com
-    - mail@pascal-wittmann.de
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_25_11
-  srcname: bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: null
-  status: outdated
-  summary: Network bandwidth monitor
-  maintainers:
-    - bjorn.forsman@gmail.com
-    - mail@pascal-wittmann.de
-  licenses:
-    - BSD-2-Clause
 - repo: nix_stable_26_05
+  srcname: bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: null
+  status: outdated
+  summary: Network bandwidth monitor
+  maintainers:
+    - bjorn.forsman@gmail.com
+    - mail@pascal-wittmann.de
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_26_11
   srcname: bmon
   visiblename: bmon
   version: "4.0"
@@ -952,18 +935,45 @@
     - openwrt-pkg@bitsofnetworks.org
   categories:
     - net
-- repo: parabola
-  subrepo: extra
+- repo: pardus_21
+  subrepo: main
   srcname: bmon
-  binname: bmon
+  binnames:
+    - bmon
   visiblename: bmon
   version: "4.0"
-  origversion: 4.0-5
+  origversion: 1:4.0-7
   status: outdated
-  summary: Portable bandwidth monitor and rate estimator
-  licenses:
-    - MIT
-    - BSD
+  maintainers:
+    - pmatthaei@debian.org
+  categories:
+    - net
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: bmon
+  binnames:
+    - bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: 1:4.0-10
+  status: outdated
+  maintainers:
+    - pmatthaei@debian.org
+  categories:
+    - net
+- repo: parrot
+  subrepo: parrot/main
+  srcname: bmon
+  binnames:
+    - bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: 1:4.0-10
+  status: outdated
+  maintainers:
+    - pmatthaei@debian.org
+  categories:
+    - net
 - repo: pkgsrc_2026_2
   srcname: net/bmon
   binname: bmon
@@ -1006,19 +1016,6 @@
   version: "5.0"
   origversion: 5.0-1
   status: newest
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: bmon
-  binnames:
-    - bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: 1:4.0-5
-  status: outdated
-  maintainers:
-    - pmatthaei@debian.org
-  categories:
-    - net
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: bmon
@@ -1054,32 +1051,6 @@
   version: "4.0"
   origversion: 1:4.0-10
   status: outdated
-  maintainers:
-    - pmatthaei@debian.org
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: bmon
-  binnames:
-    - bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: 1:4.0-10
-  status: outdated
-  maintainers:
-    - pmatthaei@debian.org
-  categories:
-    - net
-- repo: raspbian_testing
-  subrepo: main
-  srcname: bmon
-  binnames:
-    - bmon
-  visiblename: bmon
-  version: "5.0"
-  origversion: 1:5.0-1
-  status: newest
   maintainers:
     - pmatthaei@debian.org
   categories:
@@ -1126,6 +1097,34 @@
   status: newest
   maintainers:
     - urchlay@slackware.uk
+  categories:
+    - network
+- repo: slitaz_i486
+  srcname: bmon
+  binname: bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: null
+  status: outdated
+  summary: bandwidth monitor and rate estimator
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - network
+- repo: slitaz_x86_64
+  srcname: bmon
+  binname: bmon
+  visiblename: bmon
+  version: "4.0"
+  origversion: null
+  status: outdated
+  summary: bandwidth monitor and rate estimator
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - MIT
   categories:
     - network
 - repo: solus
@@ -1204,6 +1203,19 @@
     - onlyjob@debian.org
   categories:
     - universe/net
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: bmon
+  binnames:
+    - bmon
+  visiblename: bmon
+  version: "3.8"
+  origversion: 1:3.8-2build1
+  status: outdated
+  maintainers:
+    - onlyjob@debian.org
+  categories:
+    - universe/net
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: bmon
@@ -1245,19 +1257,6 @@
     - universe/net
 - repo: ubuntu_24_04
   subrepo: noble/universe
-  srcname: bmon
-  binnames:
-    - bmon
-  visiblename: bmon
-  version: "4.0"
-  origversion: 1:4.0-10
-  status: outdated
-  maintainers:
-    - pmatthaei@debian.org
-  categories:
-    - universe/net
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
   srcname: bmon
   binnames:
     - bmon
