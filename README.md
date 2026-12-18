@@ -38,22 +38,22 @@ Total: **7,955** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,404 · **Forks**: 112 · **Open issues**: 64 · **Contributors**: 21
+- **Stars**: 1,405 · **Forks**: 112 · **Open issues**: 65 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 48 · **Open PRs**: 4 · **Closed issues**: 30 · **Open issues**: 34 · **Commits**: 203
+- **Releases**: 11 · **Merged PRs**: 48 · **Open PRs**: 4 · **Closed issues**: 30 · **Open issues**: 35 · **Commits**: 203
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for bmon lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:32:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:59:45Z._
